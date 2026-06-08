@@ -66,6 +66,7 @@ local.properties
 
 # VS Code
 .vscode/
+.vs
 
 ### Operating System ###
 # macOS

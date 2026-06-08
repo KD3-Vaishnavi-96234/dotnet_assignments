@@ -1,0 +1,15 @@
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\bin\Debug\net10.0\Assignment1_Q2.exe
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\bin\Debug\net10.0\Assignment1_Q2.deps.json
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\bin\Debug\net10.0\Assignment1_Q2.runtimeconfig.json
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\bin\Debug\net10.0\Assignment1_Q2.dll
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\bin\Debug\net10.0\Assignment1_Q2.pdb
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.sourcelink.json
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.dll
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\refint\Assignment1_Q2.dll
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.pdb
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\Assignment1_Q2.genruntimeconfig.cache
+C:\Users\Dell\Desktop\Sunbeam\SunbeamAssignments\dotnet_assignments\Assignment3\Assignment1_Q2\obj\Debug\net10.0\ref\Assignment1_Q2.dll
